@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36811.4 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Read n number of values in an array and display it in reverse order.", "..\Read n number of values in an array and display it in reverse order\Read n number of values in an array and display it in reverse order..csproj", "{A4629516-DB0C-4532-AC2D-5DA8AA9E36AF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A4629516-DB0C-4532-AC2D-5DA8AA9E36AF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A4629516-DB0C-4532-AC2D-5DA8AA9E36AF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A4629516-DB0C-4532-AC2D-5DA8AA9E36AF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A4629516-DB0C-4532-AC2D-5DA8AA9E36AF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E8231F6E-5BEA-4540-9CC0-2A078FD4D544}
+	EndGlobalSection
+EndGlobal
